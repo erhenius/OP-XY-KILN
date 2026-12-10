@@ -23,6 +23,8 @@ jobs:
   sdk-143:
     runs-on: windows-latest
     steps:
+      - name: Preserve SDK source line endings for patching
+        run: git config --global core.autocrlf false
       - uses: actions/checkout@v4
         with:
           path: machine
