@@ -6,6 +6,8 @@
 
 KILN runs once on the stereo sum of each send. Tracks feeding FX I interact with one another. A second KILN on FX II gets its own controls, audio history and rider. The image above is rendered from the release display code.
 
+**SDK 1.42 collection build.** The Open-XY 0.0.8 collection for OP-XY OS 1.2.1 includes KILN as `kiln`. A fresh build reproduced the baseline firmware digest. For a standalone build, use this repository’s documented SDK requirements. [Collection build and verification](https://github.com/erhenius/OP-XY-Mic-Trigger/blob/c6eddfa88a5ca1095d13f3c20a773ff55aa68e36/docs/BUILDING.md#sdk-142-collection-build)
+
 ## Play it
 
 Choose KILN on **FX I** or **FX II**, then raise the matching send on an instrument track. **Hold Shift and turn K1** to select a mode. The four encoders edit the controls named in the highlighted row. **Press any encoder** to switch rows. On the alternate row, **K2** blends the processed and dry signal inside KILN.
