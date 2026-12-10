@@ -1,2 +1,3 @@
-# Auto detect text files and perform LF normalization
+# Normalize text and preserve byte-pinned SDK patches on every host.
 * text=auto
+*.patch text eol=lf
