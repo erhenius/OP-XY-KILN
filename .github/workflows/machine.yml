@@ -20,7 +20,7 @@ jobs:
           python-version: '3.12'
       - run: python build.py tools
       - run: python build.py compile --out "${{ runner.temp }}/kiln-module"
-  sdk-143:
+  sdk-145:
     runs-on: windows-latest
     steps:
       - name: Preserve SDK source line endings for patching
@@ -31,14 +31,14 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: etcetc000/open-xy
-          ref: 1059d7ae510f6615bb988b99433f5817a9c36d83
+          ref: a87ae1662429d27744a6ec8d82a89a70ff5445ff
           path: open-xy
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Apply KILN return meter for SDK 1.43
+      - name: Apply KILN return meter for SDK 1.45
         working-directory: open-xy
-        run: git apply ../machine/integration/sdk-1.43/return-meter.patch
+        run: git apply ../machine/integration/sdk-1.45/return-meter.patch
       - run: python open-xy/sdk.py toolchain fetch
-      - name: Link standalone KILN module with SDK 1.43
-        run: python open-xy/sdk.py compile --machine machine/kiln --memory expanded --out "${{ runner.temp }}/kiln-143"
+      - name: Link standalone KILN module with SDK 1.45
+        run: python open-xy/sdk.py compile --machine machine/kiln --memory expanded --out "${{ runner.temp }}/kiln-145"

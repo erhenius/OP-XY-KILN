@@ -73,12 +73,12 @@ On success the SDK writes the device files under `candidate/`, the memory report
 
 The snapshot is made from the upstream commit in `vendor/manifest.json` with the two listed patches applied. Both the archive and patch digests are checked by `build.py`. The SDK license and component notices are inside the snapshot. The machine license is at the repository root.
 
-## Building a standalone module with SDK 1.43
+## Building a standalone module with SDK 1.45
 
-Check out Open-XY at `1059d7ae510f6615bb988b99433f5817a9c36d83` beside this repository. From the Open-XY checkout, run these commands with an SDK-supported Blackfin toolchain. The module uses the SDK’s experimental 3.8 MiB expanded profile. The 0.2.5 hardware result in the release notes covers the original 4 MiB build.
+Check out Open-XY at `a87ae1662429d27744a6ec8d82a89a70ff5445ff` beside this repository. From the Open-XY checkout, run these commands with an SDK-supported Blackfin toolchain. The module uses the SDK’s experimental 3.8 MiB expanded profile. The 0.2.5 hardware result in the release notes covers the original 4 MiB build.
 
 ```sh
-git apply ../OP-XY-KILN/integration/sdk-1.43/return-meter.patch
+git apply ../OP-XY-KILN/integration/sdk-1.45/return-meter.patch
 python3 sdk.py toolchain fetch
 python3 sdk.py compile --machine ../OP-XY-KILN/kiln --memory expanded --out ../kiln-143-module
 ```

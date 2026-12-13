@@ -10,6 +10,12 @@ KILN runs once on the stereo sum of each send. Tracks feeding FX I interact with
 
 The standalone KILN return-meter port for SDK 1.43 passed its host checks and expanded-memory Blackfin link on Windows. Device verification of this layout is pending. [SDK 1.43 changes and checks](https://github.com/erhenius/OP-XY-KILN/pull/1)
 
+## SDK 1.45 source candidate
+
+Use the [return meter patch](integration/sdk-1.45/return-meter.patch) with the pinned SDK. The preview and five host tests passed. The host estimate was about 37,800 instructions per block at the heaviest setting, above the 30,000 guideline. Measure on the device before publishing.
+
+The [Open-XY 0.0.8.2 source](https://github.com/etcetc000/open-xy/tree/v0.0.8.2) is pinned at `a87ae166`. Native firmware and hardware checks remain pending for this revision. Earlier release ZIPs retain their original SDK requirements.
+
 ## Play it
 
 Choose KILN on **FX I** or **FX II**, then raise the matching send on an instrument track. **Hold Shift and turn K1** to select a mode. The four encoders edit the controls named in the highlighted row. **Press any encoder** to switch rows. On the alternate row, **K2** blends the processed and dry signal inside KILN.
