@@ -3,7 +3,7 @@
   "name": "KILN",
   "id": "kiln",
   "mode": "combined",
-  "sdkCommit": "a87ae1662429d27744a6ec8d82a89a70ff5445ff",
+  "sdkCommit": "2c4c7f426c7e9ca7e0c123f6551c1a3f0d4053ae",
   "machine": "kiln",
   "claims": [
     "telemetry:18",
@@ -11,7 +11,7 @@
   ],
   "patches": [
     {
-      "path": "integration/sdk-1.45/return-meter.patch",
+      "path": "integration/sdk-1.46/return-meter.patch",
       "sha256": "fdaafe1fa7c4bc8f4175a73a1abb978f814c4878f524d8e92fa65e9ffdfa0424"
     }
   ]

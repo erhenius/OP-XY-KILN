@@ -6,15 +6,17 @@
 
 KILN runs once on the stereo sum of each send. Tracks feeding FX I interact with one another. A second KILN on FX II gets its own controls, audio history and rider. The image above is rendered from the release display code.
 
-**SDK 1.42 collection build.** The Open-XY 0.0.8 collection for OP-XY OS 1.2.1 includes KILN as `kiln`. A fresh build reproduced the baseline firmware digest. For a standalone build, use this repository’s documented SDK requirements. [Collection build and verification](https://github.com/erhenius/OP-XY-Mic-Trigger/blob/c6eddfa88a5ca1095d13f3c20a773ff55aa68e36/docs/BUILDING.md#sdk-142-collection-build)
+**Earlier SDK 1.42 collection.** The Open-XY 0.0.8 collection for OP-XY OS 1.2.1 includes KILN as `kiln`. A fresh build reproduced the baseline firmware digest. For a standalone build, use this repository’s documented SDK requirements. [Collection build and verification](https://github.com/erhenius/OP-XY-Mic-Trigger/blob/c6eddfa88a5ca1095d13f3c20a773ff55aa68e36/docs/BUILDING.md#sdk-142-collection-build)
 
 The standalone KILN return-meter port for SDK 1.43 passed its host checks and expanded-memory Blackfin link on Windows. Device verification of this layout is pending. [SDK 1.43 changes and checks](https://github.com/erhenius/OP-XY-KILN/pull/1)
 
-## SDK 1.45 source candidate
+## SDK 1.46 source
 
-Use the [return meter patch](integration/sdk-1.45/return-meter.patch) with the pinned SDK. The preview and five host tests passed. The host estimate was about 37,800 instructions per block at the heaviest setting, above the 30,000 guideline. Measure on the device before publishing.
+**[Download the SDK 1.46 source ZIP](https://github.com/erhenius/OP-XY-KILN/raw/refs/heads/main/release/KILN-SDK1.46.zip)** · [Open-XY v0.0.8.5](https://github.com/etcetc000/open-xy/tree/v0.0.8.5) · OP-XY OS 1.2.1
 
-The [Open-XY 0.0.8.2 source](https://github.com/etcetc000/open-xy/tree/v0.0.8.2) is pinned at `a87ae166`. Native firmware and hardware checks remain pending for this revision. Earlier release ZIPs retain their original SDK requirements.
+The host checks passed. The Linux Blackfin development build matched a fresh rebuild. Hardware testing is pending. This package contains source code. Supply your own stock OS for the build.
+
+Use the [return meter patch](integration/sdk-1.46/return-meter.patch) with the pinned SDK. The preview and five host tests passed. The host estimate was about 37,800 instructions per block at the heaviest setting, above the 30,000 guideline. Measure on the device before publishing.
 
 ## Play it
 
