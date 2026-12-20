@@ -76,18 +76,18 @@ static inline void gateTiles(Frame& f,int row,const Knobs& p,unsigned mask){
         const int span=(804-35*k)/16;
         const int scale=(span-3-frac(8,p.d))*512/22;
         place(f,node,(e.x-span/2+2)*512,(e.y+(on?0:frac(19,p.b)))*512+42*unit,
-              scale,on?2+row:1,fill_and_stroke);
+              scale,on?2+row:1,Paint::fill_and_stroke);
     }
 }
 } }
 #include "rider.h"
 namespace kiln { namespace relief {
-static inline void draw(DisplayState& state,const Input& in,Frame& f,unsigned mode,const unsigned (&v)[4],unsigned pat){
+static inline void draw(DisplayState& state,const opxy::EffectScreenInput& in,Frame& f,unsigned mode,const unsigned (&v)[4],unsigned pat){
     unsigned masks[2]={};
     if(mode==Gate)for(unsigned ch=0;ch<2;++ch)
-        masks[ch]=gateMask(pat,ch,in.choices[ch+1],choice(in.slots[6+ch],128),in.choices[3],pat&3);
+        masks[ch]=gateMask(pat,ch,in.choice(ch+1),choice(in.slots()[6+ch],128),in.choice(3),pat&3);
     const bool warm=mode==Dirt||mode==Collision||mode==Spall;
-    const unsigned w=warm?knob(in.slots[4])>>8:0,wet=knob(in.slots[5])>>8;
+    const unsigned w=warm?knob(in.slots()[4])>>8:0,wet=knob(in.slots()[5])>>8;
     const unsigned keys[]={((v[0]>>8)<<24)|((v[1]>>8)<<16)|((v[2]>>8)<<8)|(v[3]>>8),
                             (mode<<16)|(w<<8)|wet,(masks[0]<<16)|masks[1]};
     const Knobs p={int((v[0]>>8)*4),int((v[1]>>8)*4),int((v[2]>>8)*4),int((v[3]>>8)*4),int(w*4),int(wet*4)};
@@ -101,24 +101,24 @@ static inline void draw(DisplayState& state,const Input& in,Frame& f,unsigned mo
     for(unsigned i=0;i<3;++i){state.last[i]=keys[i];state.ride.lift[i]=0;}
     if(++state.revision==0)++state.revision;
     for(unsigned i=12;i<Frame::node_count;++i)hide(f,i);
-    for(unsigned i=glyphs[mode];i<glyphs[mode+1];++i)place(f,i,29*unit,204*unit,unit,0,keep);
+    for(unsigned i=glyphs[mode];i<glyphs[mode+1];++i)place(f,i,29*unit,204*unit,unit,0,Paint::keep);
     for(int k=0;k<4;++k){
         auto& line=f.paths[k];line.key=state.revision;
-        place(f,k,60*unit,((42*2+150)*unit)/4,unit,0,keep);
+        place(f,k,60*unit,((42*2+150)*unit)/4,unit,0,Paint::keep);
         Edge previous={};
         for(int j=0;j<32;++j){
             const int t=j*1024/31;
             const Edge e=crest(mode,k,t,p);
             if(j==0 && (mode!=Gate||k<2)){
                 const int height=52+(208+18*k+24)*4/5-e.y;
-                place(f,89+k,e.x*512,42*unit+e.y*512,clamp(height*512/32,256,2*unit),0,keep);
+                place(f,89+k,e.x*512,42*unit+e.y*512,clamp(height*512/32,256,2*unit),0,Paint::keep);
             }
             line.points[j]=local(e.x,e.y);
             line.points[63-j]=local(e.x+12,e.y+e.depth);
             if(k==3 && j && mode!=Gate){
                 const int y=(previous.y+e.y)/2+(previous.depth+e.depth)/4;
                 const int width=(e.x-previous.x)*512;
-                place(f,12+j-1,(previous.x+8)*512,42*unit+y*512,clamp((width+1400)/16,1,2*unit),0,keep);
+                place(f,12+j-1,(previous.x+8)*512,42*unit+y*512,clamp((width+1400)/16,1,2*unit),0,Paint::keep);
             }
             previous=e;
         }

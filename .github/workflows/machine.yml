@@ -1,44 +1,59 @@
-name: KILN release checks
+name: SDK 2 machine checks
 on: [push, pull_request, workflow_dispatch]
 permissions:
   contents: read
+env:
+  OPEN_XY_REF: 072fcc5a66427ec661f6945ed849b21c16851b2c
 jobs:
-  host:
+  source:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
         with:
-          python-version: '3.12'
-      - run: python build.py test
-  blackfin:
-    runs-on: windows-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - run: python build.py tools
-      - run: python build.py compile --out "${{ runner.temp }}/kiln-module"
-  sdk-146:
-    runs-on: windows-latest
-    steps:
-      - name: Preserve SDK source line endings for patching
-        run: git config --global core.autocrlf false
+          path: source
+          persist-credentials: false
       - uses: actions/checkout@v4
         with:
-          path: machine
+          ref: ba2bb3e675e39100e379a7d03b68a511ff6f17d2
+          path: baseline
+          persist-credentials: false
       - uses: actions/checkout@v4
         with:
           repository: etcetc000/open-xy
-          ref: 2c4c7f426c7e9ca7e0c123f6551c1a3f0d4053ae
+          ref: ${{ env.OPEN_XY_REF }}
           path: open-xy
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Apply KILN return meter for SDK 1.46
-        working-directory: open-xy
-        run: git apply ../machine/integration/sdk-1.46/return-meter.patch
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install host and preview dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y clang lld
+          python3.12 -m pip install numpy==2.3.5
+      - name: Check saved control order against the original definition
+        run: python3.12 open-xy/sdk.py migrate --dry-run --machine source/kiln --against baseline/kiln/definition.json
+      - name: Test the SDK 2 source
+        run: python3.12 open-xy/sdk.py test --machine source/kiln --no-cpu --host-cxx g++ --cxx clang++
+  module:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: source
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: etcetc000/open-xy
+          ref: ${{ env.OPEN_XY_REF }}
+          path: open-xy
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - run: python open-xy/sdk.py toolchain fetch
-      - name: Link standalone KILN module with SDK 1.46
-        run: python open-xy/sdk.py compile --machine machine/kiln --memory expanded --out "${{ runner.temp }}/kiln-146"
+      - name: Compile the standalone Blackfin module
+        run: python open-xy/sdk.py compile --machine source/kiln --out "${{ runner.temp }}/module"

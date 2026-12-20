@@ -1,6 +1,6 @@
 // Q24 lookup tables, except periodQ12 (samples in Q12).
 #pragma once
-#include <opxy/types.hpp>
+#include <opxy/core/Types.hpp>
 namespace kiln { namespace lut {
 const opxy::i32 clipSmall[] = {
     0, 258111, 508400, 751219, 986895, 1215740, 1438047, 1654092, 1864135, 2068424,

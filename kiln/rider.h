@@ -18,8 +18,8 @@ inline int visualLevel(opxy::u32 word) {
     if(n>=2)++octave;
     return (octave-16)*16+static_cast<int>((peak>>(octave-4))&15u);
 }
-inline bool advance(Ride& r,const Input& in,unsigned mode) {
-    if(in.reduced_motion) {
+inline bool advance(Ride& r,const opxy::EffectScreenInput& in,unsigned mode) {
+    if(in.reducedMotion()) {
         const bool moving=r.power||r.energy||r.slow;
         const unsigned word=r.word;
         r.power=r.energy=r.slow=r.cooldown=r.age=r.ticks=0;
@@ -36,7 +36,7 @@ inline bool advance(Ride& r,const Input& in,unsigned mode) {
         if(peak>r.pending)r.pending=peak;
     }
     r.previous=r.word;r.primed=true;
-    r.ticks+=clamp(in.elapsed,0,128);
+    r.ticks+=clamp(in.elapsed(),0,128);
     if(r.ticks<51)return false;
     const int steps=r.ticks/51;r.ticks%=51;
     const unsigned current=r.stale<3?r.word:0;
@@ -92,7 +92,7 @@ inline void moveLandscape(DisplayState& s, Frame& f,unsigned mode,const Knobs& p
             const int height=k==3?187*unit-y:(34-frac(29,t))*unit/2;
             if(height<unit){hide(f,index);continue;}
             const int scale=clamp(height/64,32,2*unit);
-            place(f,index,at.x,y,scale,0,keep);
+            place(f,index,at.x,y,scale,0,Paint::keep);
             // Fall angles the cleavage; Fracture opens the front-face cut.
             turn(f,index,rotation(-frac(65+frac(65,p.a),frac(p.c,p.wet))));
         }
@@ -103,7 +103,7 @@ inline void moveLandscape(DisplayState& s, Frame& f,unsigned mode,const Knobs& p
     const int y=clamp(at.y-lift[0]-air*(mode==Spall?15:10),59*unit,185*unit);
     for(int i=0;i<3;++i)for(unsigned n=poseNodes[i];n<poseNodes[i+1];++n){
         if(i!=pose){hide(f,n);continue;}
-        place(f,n,at.x,y,unit,0,keep);
+        place(f,n,at.x,y,unit,0,Paint::keep);
         turn(f,n,rotation(tilt-(pose==2?48:0)));
     }
 }

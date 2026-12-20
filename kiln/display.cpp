@@ -15,15 +15,15 @@ inline void number(char* s,int n,const char* suffix=""){
 inline void byteText(char* s,unsigned n){
     const char hex[]="0123456789ABCDEF";s[0]=hex[(n>>4)&15];s[1]=hex[n&15];s[2]=0;
 }
-inline void display(DisplayState& state,const opxy::draw::Input& in,Frame& frame){
+inline void display(DisplayState& state,const opxy::EffectScreenInput& in,Frame& frame){
     using namespace opxy::draw;
-    const unsigned mode=in.choices[0]<8?in.choices[0]:0;
+    const unsigned mode=in.choice(0)<8?in.choice(0):0;
     const bool gate=mode==Gate,warm=mode==Dirt||mode==Collision||mode==Spall;
     const char* labels[8]={titles[mode][0],titles[mode][1],titles[mode][2],titles[mode][3],
                            warm?"warmth":"","mix",gate?"L 9-15":"",gate?"R 9-15":""};
     char values[8][header_capacity]={};
     unsigned v[4];
-    for(unsigned i=0;i<4;++i){v[i]=mapped(mode,i,in.slots[i]);number(values[i],rounded(v[i],100),"%");}
+    for(unsigned i=0;i<4;++i){v[i]=mapped(mode,i,in.slots()[i]);number(values[i],rounded(v[i],100),"%");}
     const unsigned pat=rounded(v[0],7);
     const char* sides[]={"Rest","Left","Right","Both"};
     if(gate){
@@ -31,7 +31,7 @@ inline void display(DisplayState& state,const opxy::draw::Input& in,Frame& frame
         copy(values[0],header_capacity,patterns[pat]);
         const char* rates[]={"1/8","1/16","1/32"};copy(values[2],header_capacity,rates[rounded(v[2],2)]);
         number(values[3],1+static_cast<int>((48u*(v[3]>>8)*(v[3]>>8)+32768)>>16),"ms");
-        for(unsigned i=0;i<2;++i)byteText(values[6+i],choice(in.slots[6+i],128));
+        for(unsigned i=0;i<2;++i)byteText(values[6+i],choice(in.slots()[6+i],128));
     }
     if(mode==Spall){
         number(values[1],(spallGrainUs(v[1])+500)/1000,"ms");
@@ -66,14 +66,14 @@ inline void display(DisplayState& state,const opxy::draw::Input& in,Frame& frame
         copy(values[1],header_capacity,note[midi%12]);unsigned n=values[1][1]?2:1;
         values[1][n]=static_cast<char>('0'+midi/12-1);values[1][n+1]=0;
     }
-    if(warm)number(values[4],rounded(knob(in.slots[4]),100),"%");
-    number(values[5],rounded(knob(in.slots[5]),100),"%");
-    if(in.shift){
+    if(warm)number(values[4],rounded(knob(in.slots()[4]),100),"%");
+    number(values[5],rounded(knob(in.slots()[5]),100),"%");
+    if(in.isShiftHeld()){
         for(unsigned i=0;i<8;++i){labels[i]="";values[i][0]=0;}
         labels[0]="mode";copy(values[0],header_capacity,names[mode]);labels[4]=labels[0];
         copy(values[4],header_capacity,values[0]);
-        if(gate)for(unsigned i=1;i<3;++i){labels[i]=labels[i+4]=i==1?"L 1-7":"R 1-7";byteText(values[i],in.choices[i]);byteText(values[i+4],in.choices[i]);}
-        if(gate){labels[3]=labels[7]="step 8";copy(values[3],header_capacity,sides[in.choices[3]&3]);copy(values[7],header_capacity,values[3]);}
+        if(gate)for(unsigned i=1;i<3;++i){labels[i]=labels[i+4]=i==1?"L 1-7":"R 1-7";byteText(values[i],in.choice(i));byteText(values[i+4],in.choice(i));}
+        if(gate){labels[3]=labels[7]="step 8";copy(values[3],header_capacity,sides[in.choice(3)&3]);copy(values[7],header_capacity,values[3]);}
     }
     page_header(state.header,in,frame,labels,values,4);
     // Long unit captions share a 55 px right half with the stock header.

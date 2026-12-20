@@ -1,5 +1,7 @@
 # KILN hardware checks
 
+**SDK 2 is pending device validation.** Confirm the return meter service, then compare the Shift row, both custom gate patterns and quiet Spall hits to the SDK 1.46 build. The host fixtures supply synthetic meter values.
+
 The developer confirmed the 0.2.5 hardware pass. Use these checks when porting the machine to a new SDK or preparing another release. The calibration figures below are historical host measurements.
 
 1. In TE Builder, measure and build KILN with your regular collection. Confirm the usual 4 MiB budget and final size check in your profile. Select KILN on a send.

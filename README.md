@@ -1,5 +1,21 @@
 # KILN
 
+> **SDK 2 development branch** · [Open-XY 072fcc5a](https://github.com/etcetc000/open-xy/commit/072fcc5a66427ec661f6945ed849b21c16851b2c) · [Original source](https://github.com/erhenius/OP-XY-KILN/tree/ba2bb3e675e39100e379a7d03b68a511ff6f17d2)
+>
+> This port covers the stereo processor, gate patterns and display. The return meter still needs a device service. The rider tests inject meter values, so verify its response to a live send before release. A Linux host comparison with the SDK 1.46 reference matched 4,096 audio blocks and 2,048 display frames byte for byte.
+>
+> Hardware validation is pending. Use the original source for an installation. The existing release files and build instructions target earlier SDKs.
+
+### Check the SDK 2 source
+
+Use the pinned Open-XY checkout in a sibling folder named `open-xy`. From this repository's root, run the following host checks.
+
+```sh
+python3.12 ../open-xy/sdk.py test --no-cpu --machine kiln
+```
+
+---
+
 **Eight stereo send effects for the Teenage Engineering OP-XY.** Put a kick and a bass on the same send and Collision lets the kick roughen the bass. Put a rimshot over a held chord and Spall catches a piece of the chord, then bends it down into the gap after the hit.
 
 ![KILN’s eight landscapes, opening with the red rider jumping as a Spall fracture passes underneath](docs/images/kiln.gif)

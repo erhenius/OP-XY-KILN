@@ -1,5 +1,5 @@
 #pragma once
-#include <opxy/effect.hpp>
+#include <opxy/effect/Effect.hpp>
 #include "controls.h"
 namespace kiln {
 struct Resonator { i32 a,b,g; };

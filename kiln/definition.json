@@ -1,5 +1,5 @@
 {
-  "schema": 1,
+  "schema": 2,
   "id": "kiln",
   "name": "KILN",
   "parameters": [
@@ -12,7 +12,9 @@
         "minimum": 0,
         "maximum": 1
       },
-      "display": "percent"
+      "slot": 0,
+      "unit": "none",
+      "caption": "stock00to99"
     },
     {
       "id": "macro2",
@@ -23,7 +25,9 @@
         "minimum": 0,
         "maximum": 1
       },
-      "display": "percent"
+      "slot": 1,
+      "unit": "none",
+      "caption": "stock00to99"
     },
     {
       "id": "macro3",
@@ -34,7 +38,9 @@
         "minimum": 0,
         "maximum": 1
       },
-      "display": "percent"
+      "slot": 2,
+      "unit": "none",
+      "caption": "stock00to99"
     },
     {
       "id": "macro4",
@@ -45,7 +51,9 @@
         "minimum": 0,
         "maximum": 1
       },
-      "display": "percent"
+      "slot": 3,
+      "unit": "none",
+      "caption": "stock00to99"
     },
     {
       "id": "warmth",
@@ -56,7 +64,9 @@
         "minimum": 0,
         "maximum": 1
       },
-      "display": "percent"
+      "slot": 4,
+      "unit": "none",
+      "caption": "stock00to99"
     },
     {
       "id": "mix",
@@ -67,7 +77,9 @@
         "minimum": 0,
         "maximum": 1
       },
-      "display": "percent"
+      "slot": 5,
+      "unit": "none",
+      "caption": "stock00to99"
     },
     {
       "id": "lefttail",
@@ -76,137 +88,523 @@
       "mapping": {
         "kind": "enum",
         "labels": [
-          ".......",
-          "......x",
-          ".....x.",
-          ".....xx",
-          "....x..",
-          "....x.x",
-          "....xx.",
-          "....xxx",
-          "...x...",
-          "...x..x",
-          "...x.x.",
-          "...x.xx",
-          "...xx..",
-          "...xx.x",
-          "...xxx.",
-          "...xxxx",
-          "..x....",
-          "..x...x",
-          "..x..x.",
-          "..x..xx",
-          "..x.x..",
-          "..x.x.x",
-          "..x.xx.",
-          "..x.xxx",
-          "..xx...",
-          "..xx..x",
-          "..xx.x.",
-          "..xx.xx",
-          "..xxx..",
-          "..xxx.x",
-          "..xxxx.",
-          "..xxxxx",
-          ".x.....",
-          ".x....x",
-          ".x...x.",
-          ".x...xx",
-          ".x..x..",
-          ".x..x.x",
-          ".x..xx.",
-          ".x..xxx",
-          ".x.x...",
-          ".x.x..x",
-          ".x.x.x.",
-          ".x.x.xx",
-          ".x.xx..",
-          ".x.xx.x",
-          ".x.xxx.",
-          ".x.xxxx",
-          ".xx....",
-          ".xx...x",
-          ".xx..x.",
-          ".xx..xx",
-          ".xx.x..",
-          ".xx.x.x",
-          ".xx.xx.",
-          ".xx.xxx",
-          ".xxx...",
-          ".xxx..x",
-          ".xxx.x.",
-          ".xxx.xx",
-          ".xxxx..",
-          ".xxxx.x",
-          ".xxxxx.",
-          ".xxxxxx",
-          "x......",
-          "x.....x",
-          "x....x.",
-          "x....xx",
-          "x...x..",
-          "x...x.x",
-          "x...xx.",
-          "x...xxx",
-          "x..x...",
-          "x..x..x",
-          "x..x.x.",
-          "x..x.xx",
-          "x..xx..",
-          "x..xx.x",
-          "x..xxx.",
-          "x..xxxx",
-          "x.x....",
-          "x.x...x",
-          "x.x..x.",
-          "x.x..xx",
-          "x.x.x..",
-          "x.x.x.x",
-          "x.x.xx.",
-          "x.x.xxx",
-          "x.xx...",
-          "x.xx..x",
-          "x.xx.x.",
-          "x.xx.xx",
-          "x.xxx..",
-          "x.xxx.x",
-          "x.xxxx.",
-          "x.xxxxx",
-          "xx.....",
-          "xx....x",
-          "xx...x.",
-          "xx...xx",
-          "xx..x..",
-          "xx..x.x",
-          "xx..xx.",
-          "xx..xxx",
-          "xx.x...",
-          "xx.x..x",
-          "xx.x.x.",
-          "xx.x.xx",
-          "xx.xx..",
-          "xx.xx.x",
-          "xx.xxx.",
-          "xx.xxxx",
-          "xxx....",
-          "xxx...x",
-          "xxx..x.",
-          "xxx..xx",
-          "xxx.x..",
-          "xxx.x.x",
-          "xxx.xx.",
-          "xxx.xxx",
-          "xxxx...",
-          "xxxx..x",
-          "xxxx.x.",
-          "xxxx.xx",
-          "xxxxx..",
-          "xxxxx.x",
-          "xxxxxx.",
-          "xxxxxxx"
+          {
+            "id": "choice0",
+            "label": "......."
+          },
+          {
+            "id": "x",
+            "label": "......x"
+          },
+          {
+            "id": "choice2",
+            "label": ".....x."
+          },
+          {
+            "id": "xx",
+            "label": ".....xx"
+          },
+          {
+            "id": "choice4",
+            "label": "....x.."
+          },
+          {
+            "id": "xX",
+            "label": "....x.x"
+          },
+          {
+            "id": "choice6",
+            "label": "....xx."
+          },
+          {
+            "id": "xxx",
+            "label": "....xxx"
+          },
+          {
+            "id": "choice8",
+            "label": "...x..."
+          },
+          {
+            "id": "choice9",
+            "label": "...x..x"
+          },
+          {
+            "id": "choice10",
+            "label": "...x.x."
+          },
+          {
+            "id": "xXx",
+            "label": "...x.xx"
+          },
+          {
+            "id": "choice12",
+            "label": "...xx.."
+          },
+          {
+            "id": "xxX",
+            "label": "...xx.x"
+          },
+          {
+            "id": "choice14",
+            "label": "...xxx."
+          },
+          {
+            "id": "xxxx",
+            "label": "...xxxx"
+          },
+          {
+            "id": "choice16",
+            "label": "..x...."
+          },
+          {
+            "id": "choice17",
+            "label": "..x...x"
+          },
+          {
+            "id": "choice18",
+            "label": "..x..x."
+          },
+          {
+            "id": "choice19",
+            "label": "..x..xx"
+          },
+          {
+            "id": "choice20",
+            "label": "..x.x.."
+          },
+          {
+            "id": "xXX",
+            "label": "..x.x.x"
+          },
+          {
+            "id": "choice22",
+            "label": "..x.xx."
+          },
+          {
+            "id": "xXxx",
+            "label": "..x.xxx"
+          },
+          {
+            "id": "choice24",
+            "label": "..xx..."
+          },
+          {
+            "id": "choice25",
+            "label": "..xx..x"
+          },
+          {
+            "id": "choice26",
+            "label": "..xx.x."
+          },
+          {
+            "id": "xxXx",
+            "label": "..xx.xx"
+          },
+          {
+            "id": "choice28",
+            "label": "..xxx.."
+          },
+          {
+            "id": "xxxX",
+            "label": "..xxx.x"
+          },
+          {
+            "id": "choice30",
+            "label": "..xxxx."
+          },
+          {
+            "id": "xxxxx",
+            "label": "..xxxxx"
+          },
+          {
+            "id": "choice32",
+            "label": ".x....."
+          },
+          {
+            "id": "choice33",
+            "label": ".x....x"
+          },
+          {
+            "id": "choice34",
+            "label": ".x...x."
+          },
+          {
+            "id": "choice35",
+            "label": ".x...xx"
+          },
+          {
+            "id": "choice36",
+            "label": ".x..x.."
+          },
+          {
+            "id": "choice37",
+            "label": ".x..x.x"
+          },
+          {
+            "id": "choice38",
+            "label": ".x..xx."
+          },
+          {
+            "id": "choice39",
+            "label": ".x..xxx"
+          },
+          {
+            "id": "choice40",
+            "label": ".x.x..."
+          },
+          {
+            "id": "choice41",
+            "label": ".x.x..x"
+          },
+          {
+            "id": "choice42",
+            "label": ".x.x.x."
+          },
+          {
+            "id": "xXXx",
+            "label": ".x.x.xx"
+          },
+          {
+            "id": "choice44",
+            "label": ".x.xx.."
+          },
+          {
+            "id": "xXxX",
+            "label": ".x.xx.x"
+          },
+          {
+            "id": "choice46",
+            "label": ".x.xxx."
+          },
+          {
+            "id": "xXxxx",
+            "label": ".x.xxxx"
+          },
+          {
+            "id": "choice48",
+            "label": ".xx...."
+          },
+          {
+            "id": "choice49",
+            "label": ".xx...x"
+          },
+          {
+            "id": "choice50",
+            "label": ".xx..x."
+          },
+          {
+            "id": "choice51",
+            "label": ".xx..xx"
+          },
+          {
+            "id": "choice52",
+            "label": ".xx.x.."
+          },
+          {
+            "id": "xxXX",
+            "label": ".xx.x.x"
+          },
+          {
+            "id": "choice54",
+            "label": ".xx.xx."
+          },
+          {
+            "id": "xxXxx",
+            "label": ".xx.xxx"
+          },
+          {
+            "id": "choice56",
+            "label": ".xxx..."
+          },
+          {
+            "id": "choice57",
+            "label": ".xxx..x"
+          },
+          {
+            "id": "choice58",
+            "label": ".xxx.x."
+          },
+          {
+            "id": "xxxXx",
+            "label": ".xxx.xx"
+          },
+          {
+            "id": "choice60",
+            "label": ".xxxx.."
+          },
+          {
+            "id": "xxxxX",
+            "label": ".xxxx.x"
+          },
+          {
+            "id": "choice62",
+            "label": ".xxxxx."
+          },
+          {
+            "id": "xxxxxx",
+            "label": ".xxxxxx"
+          },
+          {
+            "id": "choice64",
+            "label": "x......"
+          },
+          {
+            "id": "choice65",
+            "label": "x.....x"
+          },
+          {
+            "id": "choice66",
+            "label": "x....x."
+          },
+          {
+            "id": "choice67",
+            "label": "x....xx"
+          },
+          {
+            "id": "choice68",
+            "label": "x...x.."
+          },
+          {
+            "id": "choice69",
+            "label": "x...x.x"
+          },
+          {
+            "id": "choice70",
+            "label": "x...xx."
+          },
+          {
+            "id": "choice71",
+            "label": "x...xxx"
+          },
+          {
+            "id": "choice72",
+            "label": "x..x..."
+          },
+          {
+            "id": "choice73",
+            "label": "x..x..x"
+          },
+          {
+            "id": "choice74",
+            "label": "x..x.x."
+          },
+          {
+            "id": "choice75",
+            "label": "x..x.xx"
+          },
+          {
+            "id": "choice76",
+            "label": "x..xx.."
+          },
+          {
+            "id": "choice77",
+            "label": "x..xx.x"
+          },
+          {
+            "id": "choice78",
+            "label": "x..xxx."
+          },
+          {
+            "id": "choice79",
+            "label": "x..xxxx"
+          },
+          {
+            "id": "choice80",
+            "label": "x.x...."
+          },
+          {
+            "id": "choice81",
+            "label": "x.x...x"
+          },
+          {
+            "id": "choice82",
+            "label": "x.x..x."
+          },
+          {
+            "id": "choice83",
+            "label": "x.x..xx"
+          },
+          {
+            "id": "choice84",
+            "label": "x.x.x.."
+          },
+          {
+            "id": "xXXX",
+            "label": "x.x.x.x"
+          },
+          {
+            "id": "choice86",
+            "label": "x.x.xx."
+          },
+          {
+            "id": "xXXxx",
+            "label": "x.x.xxx"
+          },
+          {
+            "id": "choice88",
+            "label": "x.xx..."
+          },
+          {
+            "id": "choice89",
+            "label": "x.xx..x"
+          },
+          {
+            "id": "choice90",
+            "label": "x.xx.x."
+          },
+          {
+            "id": "xXxXx",
+            "label": "x.xx.xx"
+          },
+          {
+            "id": "choice92",
+            "label": "x.xxx.."
+          },
+          {
+            "id": "xXxxX",
+            "label": "x.xxx.x"
+          },
+          {
+            "id": "choice94",
+            "label": "x.xxxx."
+          },
+          {
+            "id": "xXxxxx",
+            "label": "x.xxxxx"
+          },
+          {
+            "id": "choice96",
+            "label": "xx....."
+          },
+          {
+            "id": "choice97",
+            "label": "xx....x"
+          },
+          {
+            "id": "choice98",
+            "label": "xx...x."
+          },
+          {
+            "id": "choice99",
+            "label": "xx...xx"
+          },
+          {
+            "id": "choice100",
+            "label": "xx..x.."
+          },
+          {
+            "id": "choice101",
+            "label": "xx..x.x"
+          },
+          {
+            "id": "choice102",
+            "label": "xx..xx."
+          },
+          {
+            "id": "choice103",
+            "label": "xx..xxx"
+          },
+          {
+            "id": "choice104",
+            "label": "xx.x..."
+          },
+          {
+            "id": "choice105",
+            "label": "xx.x..x"
+          },
+          {
+            "id": "choice106",
+            "label": "xx.x.x."
+          },
+          {
+            "id": "xxXXx",
+            "label": "xx.x.xx"
+          },
+          {
+            "id": "choice108",
+            "label": "xx.xx.."
+          },
+          {
+            "id": "xxXxX",
+            "label": "xx.xx.x"
+          },
+          {
+            "id": "choice110",
+            "label": "xx.xxx."
+          },
+          {
+            "id": "xxXxxx",
+            "label": "xx.xxxx"
+          },
+          {
+            "id": "choice112",
+            "label": "xxx...."
+          },
+          {
+            "id": "choice113",
+            "label": "xxx...x"
+          },
+          {
+            "id": "choice114",
+            "label": "xxx..x."
+          },
+          {
+            "id": "choice115",
+            "label": "xxx..xx"
+          },
+          {
+            "id": "choice116",
+            "label": "xxx.x.."
+          },
+          {
+            "id": "xxxXX",
+            "label": "xxx.x.x"
+          },
+          {
+            "id": "choice118",
+            "label": "xxx.xx."
+          },
+          {
+            "id": "xxxXxx",
+            "label": "xxx.xxx"
+          },
+          {
+            "id": "choice120",
+            "label": "xxxx..."
+          },
+          {
+            "id": "choice121",
+            "label": "xxxx..x"
+          },
+          {
+            "id": "choice122",
+            "label": "xxxx.x."
+          },
+          {
+            "id": "xxxxXx",
+            "label": "xxxx.xx"
+          },
+          {
+            "id": "choice124",
+            "label": "xxxxx.."
+          },
+          {
+            "id": "xxxxxX",
+            "label": "xxxxx.x"
+          },
+          {
+            "id": "choice126",
+            "label": "xxxxxx."
+          },
+          {
+            "id": "xxxxxxx",
+            "label": "xxxxxxx"
+          }
         ]
       },
-      "display": "enum"
+      "slot": 6,
+      "unit": "none",
+      "caption": "enumLabel"
     },
     {
       "id": "righttail",
@@ -215,137 +613,523 @@
       "mapping": {
         "kind": "enum",
         "labels": [
-          ".......",
-          "......x",
-          ".....x.",
-          ".....xx",
-          "....x..",
-          "....x.x",
-          "....xx.",
-          "....xxx",
-          "...x...",
-          "...x..x",
-          "...x.x.",
-          "...x.xx",
-          "...xx..",
-          "...xx.x",
-          "...xxx.",
-          "...xxxx",
-          "..x....",
-          "..x...x",
-          "..x..x.",
-          "..x..xx",
-          "..x.x..",
-          "..x.x.x",
-          "..x.xx.",
-          "..x.xxx",
-          "..xx...",
-          "..xx..x",
-          "..xx.x.",
-          "..xx.xx",
-          "..xxx..",
-          "..xxx.x",
-          "..xxxx.",
-          "..xxxxx",
-          ".x.....",
-          ".x....x",
-          ".x...x.",
-          ".x...xx",
-          ".x..x..",
-          ".x..x.x",
-          ".x..xx.",
-          ".x..xxx",
-          ".x.x...",
-          ".x.x..x",
-          ".x.x.x.",
-          ".x.x.xx",
-          ".x.xx..",
-          ".x.xx.x",
-          ".x.xxx.",
-          ".x.xxxx",
-          ".xx....",
-          ".xx...x",
-          ".xx..x.",
-          ".xx..xx",
-          ".xx.x..",
-          ".xx.x.x",
-          ".xx.xx.",
-          ".xx.xxx",
-          ".xxx...",
-          ".xxx..x",
-          ".xxx.x.",
-          ".xxx.xx",
-          ".xxxx..",
-          ".xxxx.x",
-          ".xxxxx.",
-          ".xxxxxx",
-          "x......",
-          "x.....x",
-          "x....x.",
-          "x....xx",
-          "x...x..",
-          "x...x.x",
-          "x...xx.",
-          "x...xxx",
-          "x..x...",
-          "x..x..x",
-          "x..x.x.",
-          "x..x.xx",
-          "x..xx..",
-          "x..xx.x",
-          "x..xxx.",
-          "x..xxxx",
-          "x.x....",
-          "x.x...x",
-          "x.x..x.",
-          "x.x..xx",
-          "x.x.x..",
-          "x.x.x.x",
-          "x.x.xx.",
-          "x.x.xxx",
-          "x.xx...",
-          "x.xx..x",
-          "x.xx.x.",
-          "x.xx.xx",
-          "x.xxx..",
-          "x.xxx.x",
-          "x.xxxx.",
-          "x.xxxxx",
-          "xx.....",
-          "xx....x",
-          "xx...x.",
-          "xx...xx",
-          "xx..x..",
-          "xx..x.x",
-          "xx..xx.",
-          "xx..xxx",
-          "xx.x...",
-          "xx.x..x",
-          "xx.x.x.",
-          "xx.x.xx",
-          "xx.xx..",
-          "xx.xx.x",
-          "xx.xxx.",
-          "xx.xxxx",
-          "xxx....",
-          "xxx...x",
-          "xxx..x.",
-          "xxx..xx",
-          "xxx.x..",
-          "xxx.x.x",
-          "xxx.xx.",
-          "xxx.xxx",
-          "xxxx...",
-          "xxxx..x",
-          "xxxx.x.",
-          "xxxx.xx",
-          "xxxxx..",
-          "xxxxx.x",
-          "xxxxxx.",
-          "xxxxxxx"
+          {
+            "id": "choice0",
+            "label": "......."
+          },
+          {
+            "id": "x",
+            "label": "......x"
+          },
+          {
+            "id": "choice2",
+            "label": ".....x."
+          },
+          {
+            "id": "xx",
+            "label": ".....xx"
+          },
+          {
+            "id": "choice4",
+            "label": "....x.."
+          },
+          {
+            "id": "xX",
+            "label": "....x.x"
+          },
+          {
+            "id": "choice6",
+            "label": "....xx."
+          },
+          {
+            "id": "xxx",
+            "label": "....xxx"
+          },
+          {
+            "id": "choice8",
+            "label": "...x..."
+          },
+          {
+            "id": "choice9",
+            "label": "...x..x"
+          },
+          {
+            "id": "choice10",
+            "label": "...x.x."
+          },
+          {
+            "id": "xXx",
+            "label": "...x.xx"
+          },
+          {
+            "id": "choice12",
+            "label": "...xx.."
+          },
+          {
+            "id": "xxX",
+            "label": "...xx.x"
+          },
+          {
+            "id": "choice14",
+            "label": "...xxx."
+          },
+          {
+            "id": "xxxx",
+            "label": "...xxxx"
+          },
+          {
+            "id": "choice16",
+            "label": "..x...."
+          },
+          {
+            "id": "choice17",
+            "label": "..x...x"
+          },
+          {
+            "id": "choice18",
+            "label": "..x..x."
+          },
+          {
+            "id": "choice19",
+            "label": "..x..xx"
+          },
+          {
+            "id": "choice20",
+            "label": "..x.x.."
+          },
+          {
+            "id": "xXX",
+            "label": "..x.x.x"
+          },
+          {
+            "id": "choice22",
+            "label": "..x.xx."
+          },
+          {
+            "id": "xXxx",
+            "label": "..x.xxx"
+          },
+          {
+            "id": "choice24",
+            "label": "..xx..."
+          },
+          {
+            "id": "choice25",
+            "label": "..xx..x"
+          },
+          {
+            "id": "choice26",
+            "label": "..xx.x."
+          },
+          {
+            "id": "xxXx",
+            "label": "..xx.xx"
+          },
+          {
+            "id": "choice28",
+            "label": "..xxx.."
+          },
+          {
+            "id": "xxxX",
+            "label": "..xxx.x"
+          },
+          {
+            "id": "choice30",
+            "label": "..xxxx."
+          },
+          {
+            "id": "xxxxx",
+            "label": "..xxxxx"
+          },
+          {
+            "id": "choice32",
+            "label": ".x....."
+          },
+          {
+            "id": "choice33",
+            "label": ".x....x"
+          },
+          {
+            "id": "choice34",
+            "label": ".x...x."
+          },
+          {
+            "id": "choice35",
+            "label": ".x...xx"
+          },
+          {
+            "id": "choice36",
+            "label": ".x..x.."
+          },
+          {
+            "id": "choice37",
+            "label": ".x..x.x"
+          },
+          {
+            "id": "choice38",
+            "label": ".x..xx."
+          },
+          {
+            "id": "choice39",
+            "label": ".x..xxx"
+          },
+          {
+            "id": "choice40",
+            "label": ".x.x..."
+          },
+          {
+            "id": "choice41",
+            "label": ".x.x..x"
+          },
+          {
+            "id": "choice42",
+            "label": ".x.x.x."
+          },
+          {
+            "id": "xXXx",
+            "label": ".x.x.xx"
+          },
+          {
+            "id": "choice44",
+            "label": ".x.xx.."
+          },
+          {
+            "id": "xXxX",
+            "label": ".x.xx.x"
+          },
+          {
+            "id": "choice46",
+            "label": ".x.xxx."
+          },
+          {
+            "id": "xXxxx",
+            "label": ".x.xxxx"
+          },
+          {
+            "id": "choice48",
+            "label": ".xx...."
+          },
+          {
+            "id": "choice49",
+            "label": ".xx...x"
+          },
+          {
+            "id": "choice50",
+            "label": ".xx..x."
+          },
+          {
+            "id": "choice51",
+            "label": ".xx..xx"
+          },
+          {
+            "id": "choice52",
+            "label": ".xx.x.."
+          },
+          {
+            "id": "xxXX",
+            "label": ".xx.x.x"
+          },
+          {
+            "id": "choice54",
+            "label": ".xx.xx."
+          },
+          {
+            "id": "xxXxx",
+            "label": ".xx.xxx"
+          },
+          {
+            "id": "choice56",
+            "label": ".xxx..."
+          },
+          {
+            "id": "choice57",
+            "label": ".xxx..x"
+          },
+          {
+            "id": "choice58",
+            "label": ".xxx.x."
+          },
+          {
+            "id": "xxxXx",
+            "label": ".xxx.xx"
+          },
+          {
+            "id": "choice60",
+            "label": ".xxxx.."
+          },
+          {
+            "id": "xxxxX",
+            "label": ".xxxx.x"
+          },
+          {
+            "id": "choice62",
+            "label": ".xxxxx."
+          },
+          {
+            "id": "xxxxxx",
+            "label": ".xxxxxx"
+          },
+          {
+            "id": "choice64",
+            "label": "x......"
+          },
+          {
+            "id": "choice65",
+            "label": "x.....x"
+          },
+          {
+            "id": "choice66",
+            "label": "x....x."
+          },
+          {
+            "id": "choice67",
+            "label": "x....xx"
+          },
+          {
+            "id": "choice68",
+            "label": "x...x.."
+          },
+          {
+            "id": "choice69",
+            "label": "x...x.x"
+          },
+          {
+            "id": "choice70",
+            "label": "x...xx."
+          },
+          {
+            "id": "choice71",
+            "label": "x...xxx"
+          },
+          {
+            "id": "choice72",
+            "label": "x..x..."
+          },
+          {
+            "id": "choice73",
+            "label": "x..x..x"
+          },
+          {
+            "id": "choice74",
+            "label": "x..x.x."
+          },
+          {
+            "id": "choice75",
+            "label": "x..x.xx"
+          },
+          {
+            "id": "choice76",
+            "label": "x..xx.."
+          },
+          {
+            "id": "choice77",
+            "label": "x..xx.x"
+          },
+          {
+            "id": "choice78",
+            "label": "x..xxx."
+          },
+          {
+            "id": "choice79",
+            "label": "x..xxxx"
+          },
+          {
+            "id": "choice80",
+            "label": "x.x...."
+          },
+          {
+            "id": "choice81",
+            "label": "x.x...x"
+          },
+          {
+            "id": "choice82",
+            "label": "x.x..x."
+          },
+          {
+            "id": "choice83",
+            "label": "x.x..xx"
+          },
+          {
+            "id": "choice84",
+            "label": "x.x.x.."
+          },
+          {
+            "id": "xXXX",
+            "label": "x.x.x.x"
+          },
+          {
+            "id": "choice86",
+            "label": "x.x.xx."
+          },
+          {
+            "id": "xXXxx",
+            "label": "x.x.xxx"
+          },
+          {
+            "id": "choice88",
+            "label": "x.xx..."
+          },
+          {
+            "id": "choice89",
+            "label": "x.xx..x"
+          },
+          {
+            "id": "choice90",
+            "label": "x.xx.x."
+          },
+          {
+            "id": "xXxXx",
+            "label": "x.xx.xx"
+          },
+          {
+            "id": "choice92",
+            "label": "x.xxx.."
+          },
+          {
+            "id": "xXxxX",
+            "label": "x.xxx.x"
+          },
+          {
+            "id": "choice94",
+            "label": "x.xxxx."
+          },
+          {
+            "id": "xXxxxx",
+            "label": "x.xxxxx"
+          },
+          {
+            "id": "choice96",
+            "label": "xx....."
+          },
+          {
+            "id": "choice97",
+            "label": "xx....x"
+          },
+          {
+            "id": "choice98",
+            "label": "xx...x."
+          },
+          {
+            "id": "choice99",
+            "label": "xx...xx"
+          },
+          {
+            "id": "choice100",
+            "label": "xx..x.."
+          },
+          {
+            "id": "choice101",
+            "label": "xx..x.x"
+          },
+          {
+            "id": "choice102",
+            "label": "xx..xx."
+          },
+          {
+            "id": "choice103",
+            "label": "xx..xxx"
+          },
+          {
+            "id": "choice104",
+            "label": "xx.x..."
+          },
+          {
+            "id": "choice105",
+            "label": "xx.x..x"
+          },
+          {
+            "id": "choice106",
+            "label": "xx.x.x."
+          },
+          {
+            "id": "xxXXx",
+            "label": "xx.x.xx"
+          },
+          {
+            "id": "choice108",
+            "label": "xx.xx.."
+          },
+          {
+            "id": "xxXxX",
+            "label": "xx.xx.x"
+          },
+          {
+            "id": "choice110",
+            "label": "xx.xxx."
+          },
+          {
+            "id": "xxXxxx",
+            "label": "xx.xxxx"
+          },
+          {
+            "id": "choice112",
+            "label": "xxx...."
+          },
+          {
+            "id": "choice113",
+            "label": "xxx...x"
+          },
+          {
+            "id": "choice114",
+            "label": "xxx..x."
+          },
+          {
+            "id": "choice115",
+            "label": "xxx..xx"
+          },
+          {
+            "id": "choice116",
+            "label": "xxx.x.."
+          },
+          {
+            "id": "xxxXX",
+            "label": "xxx.x.x"
+          },
+          {
+            "id": "choice118",
+            "label": "xxx.xx."
+          },
+          {
+            "id": "xxxXxx",
+            "label": "xxx.xxx"
+          },
+          {
+            "id": "choice120",
+            "label": "xxxx..."
+          },
+          {
+            "id": "choice121",
+            "label": "xxxx..x"
+          },
+          {
+            "id": "choice122",
+            "label": "xxxx.x."
+          },
+          {
+            "id": "xxxxXx",
+            "label": "xxxx.xx"
+          },
+          {
+            "id": "choice124",
+            "label": "xxxxx.."
+          },
+          {
+            "id": "xxxxxX",
+            "label": "xxxxx.x"
+          },
+          {
+            "id": "choice126",
+            "label": "xxxxxx."
+          },
+          {
+            "id": "xxxxxxx",
+            "label": "xxxxxxx"
+          }
         ]
       },
-      "display": "enum"
+      "slot": 7,
+      "unit": "none",
+      "caption": "enumLabel"
     }
   ],
   "press": "page",
@@ -357,17 +1141,43 @@
       "mapping": {
         "kind": "enum",
         "labels": [
-          "Collision",
-          "Transient Space",
-          "Formant",
-          "Stereo Gate",
-          "Dynamic Dirt",
-          "Memory Drive",
-          "Tuned Dirt",
-          "Spall"
+          {
+            "id": "collision",
+            "label": "Collision"
+          },
+          {
+            "id": "transientSpace",
+            "label": "Transient Space"
+          },
+          {
+            "id": "formant",
+            "label": "Formant"
+          },
+          {
+            "id": "stereoGate",
+            "label": "Stereo Gate"
+          },
+          {
+            "id": "dynamicDirt",
+            "label": "Dynamic Dirt"
+          },
+          {
+            "id": "memoryDrive",
+            "label": "Memory Drive"
+          },
+          {
+            "id": "tunedDirt",
+            "label": "Tuned Dirt"
+          },
+          {
+            "id": "spall",
+            "label": "Spall"
+          }
         ]
       },
-      "display": "enum"
+      "slot": 0,
+      "unit": "none",
+      "caption": "enumLabel"
     },
     {
       "id": "lefthead",
@@ -376,137 +1186,523 @@
       "mapping": {
         "kind": "enum",
         "labels": [
-          ".......",
-          "......x",
-          ".....x.",
-          ".....xx",
-          "....x..",
-          "....x.x",
-          "....xx.",
-          "....xxx",
-          "...x...",
-          "...x..x",
-          "...x.x.",
-          "...x.xx",
-          "...xx..",
-          "...xx.x",
-          "...xxx.",
-          "...xxxx",
-          "..x....",
-          "..x...x",
-          "..x..x.",
-          "..x..xx",
-          "..x.x..",
-          "..x.x.x",
-          "..x.xx.",
-          "..x.xxx",
-          "..xx...",
-          "..xx..x",
-          "..xx.x.",
-          "..xx.xx",
-          "..xxx..",
-          "..xxx.x",
-          "..xxxx.",
-          "..xxxxx",
-          ".x.....",
-          ".x....x",
-          ".x...x.",
-          ".x...xx",
-          ".x..x..",
-          ".x..x.x",
-          ".x..xx.",
-          ".x..xxx",
-          ".x.x...",
-          ".x.x..x",
-          ".x.x.x.",
-          ".x.x.xx",
-          ".x.xx..",
-          ".x.xx.x",
-          ".x.xxx.",
-          ".x.xxxx",
-          ".xx....",
-          ".xx...x",
-          ".xx..x.",
-          ".xx..xx",
-          ".xx.x..",
-          ".xx.x.x",
-          ".xx.xx.",
-          ".xx.xxx",
-          ".xxx...",
-          ".xxx..x",
-          ".xxx.x.",
-          ".xxx.xx",
-          ".xxxx..",
-          ".xxxx.x",
-          ".xxxxx.",
-          ".xxxxxx",
-          "x......",
-          "x.....x",
-          "x....x.",
-          "x....xx",
-          "x...x..",
-          "x...x.x",
-          "x...xx.",
-          "x...xxx",
-          "x..x...",
-          "x..x..x",
-          "x..x.x.",
-          "x..x.xx",
-          "x..xx..",
-          "x..xx.x",
-          "x..xxx.",
-          "x..xxxx",
-          "x.x....",
-          "x.x...x",
-          "x.x..x.",
-          "x.x..xx",
-          "x.x.x..",
-          "x.x.x.x",
-          "x.x.xx.",
-          "x.x.xxx",
-          "x.xx...",
-          "x.xx..x",
-          "x.xx.x.",
-          "x.xx.xx",
-          "x.xxx..",
-          "x.xxx.x",
-          "x.xxxx.",
-          "x.xxxxx",
-          "xx.....",
-          "xx....x",
-          "xx...x.",
-          "xx...xx",
-          "xx..x..",
-          "xx..x.x",
-          "xx..xx.",
-          "xx..xxx",
-          "xx.x...",
-          "xx.x..x",
-          "xx.x.x.",
-          "xx.x.xx",
-          "xx.xx..",
-          "xx.xx.x",
-          "xx.xxx.",
-          "xx.xxxx",
-          "xxx....",
-          "xxx...x",
-          "xxx..x.",
-          "xxx..xx",
-          "xxx.x..",
-          "xxx.x.x",
-          "xxx.xx.",
-          "xxx.xxx",
-          "xxxx...",
-          "xxxx..x",
-          "xxxx.x.",
-          "xxxx.xx",
-          "xxxxx..",
-          "xxxxx.x",
-          "xxxxxx.",
-          "xxxxxxx"
+          {
+            "id": "choice0",
+            "label": "......."
+          },
+          {
+            "id": "x",
+            "label": "......x"
+          },
+          {
+            "id": "choice2",
+            "label": ".....x."
+          },
+          {
+            "id": "xx",
+            "label": ".....xx"
+          },
+          {
+            "id": "choice4",
+            "label": "....x.."
+          },
+          {
+            "id": "xX",
+            "label": "....x.x"
+          },
+          {
+            "id": "choice6",
+            "label": "....xx."
+          },
+          {
+            "id": "xxx",
+            "label": "....xxx"
+          },
+          {
+            "id": "choice8",
+            "label": "...x..."
+          },
+          {
+            "id": "choice9",
+            "label": "...x..x"
+          },
+          {
+            "id": "choice10",
+            "label": "...x.x."
+          },
+          {
+            "id": "xXx",
+            "label": "...x.xx"
+          },
+          {
+            "id": "choice12",
+            "label": "...xx.."
+          },
+          {
+            "id": "xxX",
+            "label": "...xx.x"
+          },
+          {
+            "id": "choice14",
+            "label": "...xxx."
+          },
+          {
+            "id": "xxxx",
+            "label": "...xxxx"
+          },
+          {
+            "id": "choice16",
+            "label": "..x...."
+          },
+          {
+            "id": "choice17",
+            "label": "..x...x"
+          },
+          {
+            "id": "choice18",
+            "label": "..x..x."
+          },
+          {
+            "id": "choice19",
+            "label": "..x..xx"
+          },
+          {
+            "id": "choice20",
+            "label": "..x.x.."
+          },
+          {
+            "id": "xXX",
+            "label": "..x.x.x"
+          },
+          {
+            "id": "choice22",
+            "label": "..x.xx."
+          },
+          {
+            "id": "xXxx",
+            "label": "..x.xxx"
+          },
+          {
+            "id": "choice24",
+            "label": "..xx..."
+          },
+          {
+            "id": "choice25",
+            "label": "..xx..x"
+          },
+          {
+            "id": "choice26",
+            "label": "..xx.x."
+          },
+          {
+            "id": "xxXx",
+            "label": "..xx.xx"
+          },
+          {
+            "id": "choice28",
+            "label": "..xxx.."
+          },
+          {
+            "id": "xxxX",
+            "label": "..xxx.x"
+          },
+          {
+            "id": "choice30",
+            "label": "..xxxx."
+          },
+          {
+            "id": "xxxxx",
+            "label": "..xxxxx"
+          },
+          {
+            "id": "choice32",
+            "label": ".x....."
+          },
+          {
+            "id": "choice33",
+            "label": ".x....x"
+          },
+          {
+            "id": "choice34",
+            "label": ".x...x."
+          },
+          {
+            "id": "choice35",
+            "label": ".x...xx"
+          },
+          {
+            "id": "choice36",
+            "label": ".x..x.."
+          },
+          {
+            "id": "choice37",
+            "label": ".x..x.x"
+          },
+          {
+            "id": "choice38",
+            "label": ".x..xx."
+          },
+          {
+            "id": "choice39",
+            "label": ".x..xxx"
+          },
+          {
+            "id": "choice40",
+            "label": ".x.x..."
+          },
+          {
+            "id": "choice41",
+            "label": ".x.x..x"
+          },
+          {
+            "id": "choice42",
+            "label": ".x.x.x."
+          },
+          {
+            "id": "xXXx",
+            "label": ".x.x.xx"
+          },
+          {
+            "id": "choice44",
+            "label": ".x.xx.."
+          },
+          {
+            "id": "xXxX",
+            "label": ".x.xx.x"
+          },
+          {
+            "id": "choice46",
+            "label": ".x.xxx."
+          },
+          {
+            "id": "xXxxx",
+            "label": ".x.xxxx"
+          },
+          {
+            "id": "choice48",
+            "label": ".xx...."
+          },
+          {
+            "id": "choice49",
+            "label": ".xx...x"
+          },
+          {
+            "id": "choice50",
+            "label": ".xx..x."
+          },
+          {
+            "id": "choice51",
+            "label": ".xx..xx"
+          },
+          {
+            "id": "choice52",
+            "label": ".xx.x.."
+          },
+          {
+            "id": "xxXX",
+            "label": ".xx.x.x"
+          },
+          {
+            "id": "choice54",
+            "label": ".xx.xx."
+          },
+          {
+            "id": "xxXxx",
+            "label": ".xx.xxx"
+          },
+          {
+            "id": "choice56",
+            "label": ".xxx..."
+          },
+          {
+            "id": "choice57",
+            "label": ".xxx..x"
+          },
+          {
+            "id": "choice58",
+            "label": ".xxx.x."
+          },
+          {
+            "id": "xxxXx",
+            "label": ".xxx.xx"
+          },
+          {
+            "id": "choice60",
+            "label": ".xxxx.."
+          },
+          {
+            "id": "xxxxX",
+            "label": ".xxxx.x"
+          },
+          {
+            "id": "choice62",
+            "label": ".xxxxx."
+          },
+          {
+            "id": "xxxxxx",
+            "label": ".xxxxxx"
+          },
+          {
+            "id": "choice64",
+            "label": "x......"
+          },
+          {
+            "id": "choice65",
+            "label": "x.....x"
+          },
+          {
+            "id": "choice66",
+            "label": "x....x."
+          },
+          {
+            "id": "choice67",
+            "label": "x....xx"
+          },
+          {
+            "id": "choice68",
+            "label": "x...x.."
+          },
+          {
+            "id": "choice69",
+            "label": "x...x.x"
+          },
+          {
+            "id": "choice70",
+            "label": "x...xx."
+          },
+          {
+            "id": "choice71",
+            "label": "x...xxx"
+          },
+          {
+            "id": "choice72",
+            "label": "x..x..."
+          },
+          {
+            "id": "choice73",
+            "label": "x..x..x"
+          },
+          {
+            "id": "choice74",
+            "label": "x..x.x."
+          },
+          {
+            "id": "choice75",
+            "label": "x..x.xx"
+          },
+          {
+            "id": "choice76",
+            "label": "x..xx.."
+          },
+          {
+            "id": "choice77",
+            "label": "x..xx.x"
+          },
+          {
+            "id": "choice78",
+            "label": "x..xxx."
+          },
+          {
+            "id": "choice79",
+            "label": "x..xxxx"
+          },
+          {
+            "id": "choice80",
+            "label": "x.x...."
+          },
+          {
+            "id": "choice81",
+            "label": "x.x...x"
+          },
+          {
+            "id": "choice82",
+            "label": "x.x..x."
+          },
+          {
+            "id": "choice83",
+            "label": "x.x..xx"
+          },
+          {
+            "id": "choice84",
+            "label": "x.x.x.."
+          },
+          {
+            "id": "xXXX",
+            "label": "x.x.x.x"
+          },
+          {
+            "id": "choice86",
+            "label": "x.x.xx."
+          },
+          {
+            "id": "xXXxx",
+            "label": "x.x.xxx"
+          },
+          {
+            "id": "choice88",
+            "label": "x.xx..."
+          },
+          {
+            "id": "choice89",
+            "label": "x.xx..x"
+          },
+          {
+            "id": "choice90",
+            "label": "x.xx.x."
+          },
+          {
+            "id": "xXxXx",
+            "label": "x.xx.xx"
+          },
+          {
+            "id": "choice92",
+            "label": "x.xxx.."
+          },
+          {
+            "id": "xXxxX",
+            "label": "x.xxx.x"
+          },
+          {
+            "id": "choice94",
+            "label": "x.xxxx."
+          },
+          {
+            "id": "xXxxxx",
+            "label": "x.xxxxx"
+          },
+          {
+            "id": "choice96",
+            "label": "xx....."
+          },
+          {
+            "id": "choice97",
+            "label": "xx....x"
+          },
+          {
+            "id": "choice98",
+            "label": "xx...x."
+          },
+          {
+            "id": "choice99",
+            "label": "xx...xx"
+          },
+          {
+            "id": "choice100",
+            "label": "xx..x.."
+          },
+          {
+            "id": "choice101",
+            "label": "xx..x.x"
+          },
+          {
+            "id": "choice102",
+            "label": "xx..xx."
+          },
+          {
+            "id": "choice103",
+            "label": "xx..xxx"
+          },
+          {
+            "id": "choice104",
+            "label": "xx.x..."
+          },
+          {
+            "id": "choice105",
+            "label": "xx.x..x"
+          },
+          {
+            "id": "choice106",
+            "label": "xx.x.x."
+          },
+          {
+            "id": "xxXXx",
+            "label": "xx.x.xx"
+          },
+          {
+            "id": "choice108",
+            "label": "xx.xx.."
+          },
+          {
+            "id": "xxXxX",
+            "label": "xx.xx.x"
+          },
+          {
+            "id": "choice110",
+            "label": "xx.xxx."
+          },
+          {
+            "id": "xxXxxx",
+            "label": "xx.xxxx"
+          },
+          {
+            "id": "choice112",
+            "label": "xxx...."
+          },
+          {
+            "id": "choice113",
+            "label": "xxx...x"
+          },
+          {
+            "id": "choice114",
+            "label": "xxx..x."
+          },
+          {
+            "id": "choice115",
+            "label": "xxx..xx"
+          },
+          {
+            "id": "choice116",
+            "label": "xxx.x.."
+          },
+          {
+            "id": "xxxXX",
+            "label": "xxx.x.x"
+          },
+          {
+            "id": "choice118",
+            "label": "xxx.xx."
+          },
+          {
+            "id": "xxxXxx",
+            "label": "xxx.xxx"
+          },
+          {
+            "id": "choice120",
+            "label": "xxxx..."
+          },
+          {
+            "id": "choice121",
+            "label": "xxxx..x"
+          },
+          {
+            "id": "choice122",
+            "label": "xxxx.x."
+          },
+          {
+            "id": "xxxxXx",
+            "label": "xxxx.xx"
+          },
+          {
+            "id": "choice124",
+            "label": "xxxxx.."
+          },
+          {
+            "id": "xxxxxX",
+            "label": "xxxxx.x"
+          },
+          {
+            "id": "choice126",
+            "label": "xxxxxx."
+          },
+          {
+            "id": "xxxxxxx",
+            "label": "xxxxxxx"
+          }
         ]
       },
-      "display": "enum"
+      "slot": 1,
+      "unit": "none",
+      "caption": "enumLabel"
     },
     {
       "id": "righthead",
@@ -515,137 +1711,523 @@
       "mapping": {
         "kind": "enum",
         "labels": [
-          ".......",
-          "......x",
-          ".....x.",
-          ".....xx",
-          "....x..",
-          "....x.x",
-          "....xx.",
-          "....xxx",
-          "...x...",
-          "...x..x",
-          "...x.x.",
-          "...x.xx",
-          "...xx..",
-          "...xx.x",
-          "...xxx.",
-          "...xxxx",
-          "..x....",
-          "..x...x",
-          "..x..x.",
-          "..x..xx",
-          "..x.x..",
-          "..x.x.x",
-          "..x.xx.",
-          "..x.xxx",
-          "..xx...",
-          "..xx..x",
-          "..xx.x.",
-          "..xx.xx",
-          "..xxx..",
-          "..xxx.x",
-          "..xxxx.",
-          "..xxxxx",
-          ".x.....",
-          ".x....x",
-          ".x...x.",
-          ".x...xx",
-          ".x..x..",
-          ".x..x.x",
-          ".x..xx.",
-          ".x..xxx",
-          ".x.x...",
-          ".x.x..x",
-          ".x.x.x.",
-          ".x.x.xx",
-          ".x.xx..",
-          ".x.xx.x",
-          ".x.xxx.",
-          ".x.xxxx",
-          ".xx....",
-          ".xx...x",
-          ".xx..x.",
-          ".xx..xx",
-          ".xx.x..",
-          ".xx.x.x",
-          ".xx.xx.",
-          ".xx.xxx",
-          ".xxx...",
-          ".xxx..x",
-          ".xxx.x.",
-          ".xxx.xx",
-          ".xxxx..",
-          ".xxxx.x",
-          ".xxxxx.",
-          ".xxxxxx",
-          "x......",
-          "x.....x",
-          "x....x.",
-          "x....xx",
-          "x...x..",
-          "x...x.x",
-          "x...xx.",
-          "x...xxx",
-          "x..x...",
-          "x..x..x",
-          "x..x.x.",
-          "x..x.xx",
-          "x..xx..",
-          "x..xx.x",
-          "x..xxx.",
-          "x..xxxx",
-          "x.x....",
-          "x.x...x",
-          "x.x..x.",
-          "x.x..xx",
-          "x.x.x..",
-          "x.x.x.x",
-          "x.x.xx.",
-          "x.x.xxx",
-          "x.xx...",
-          "x.xx..x",
-          "x.xx.x.",
-          "x.xx.xx",
-          "x.xxx..",
-          "x.xxx.x",
-          "x.xxxx.",
-          "x.xxxxx",
-          "xx.....",
-          "xx....x",
-          "xx...x.",
-          "xx...xx",
-          "xx..x..",
-          "xx..x.x",
-          "xx..xx.",
-          "xx..xxx",
-          "xx.x...",
-          "xx.x..x",
-          "xx.x.x.",
-          "xx.x.xx",
-          "xx.xx..",
-          "xx.xx.x",
-          "xx.xxx.",
-          "xx.xxxx",
-          "xxx....",
-          "xxx...x",
-          "xxx..x.",
-          "xxx..xx",
-          "xxx.x..",
-          "xxx.x.x",
-          "xxx.xx.",
-          "xxx.xxx",
-          "xxxx...",
-          "xxxx..x",
-          "xxxx.x.",
-          "xxxx.xx",
-          "xxxxx..",
-          "xxxxx.x",
-          "xxxxxx.",
-          "xxxxxxx"
+          {
+            "id": "choice0",
+            "label": "......."
+          },
+          {
+            "id": "x",
+            "label": "......x"
+          },
+          {
+            "id": "choice2",
+            "label": ".....x."
+          },
+          {
+            "id": "xx",
+            "label": ".....xx"
+          },
+          {
+            "id": "choice4",
+            "label": "....x.."
+          },
+          {
+            "id": "xX",
+            "label": "....x.x"
+          },
+          {
+            "id": "choice6",
+            "label": "....xx."
+          },
+          {
+            "id": "xxx",
+            "label": "....xxx"
+          },
+          {
+            "id": "choice8",
+            "label": "...x..."
+          },
+          {
+            "id": "choice9",
+            "label": "...x..x"
+          },
+          {
+            "id": "choice10",
+            "label": "...x.x."
+          },
+          {
+            "id": "xXx",
+            "label": "...x.xx"
+          },
+          {
+            "id": "choice12",
+            "label": "...xx.."
+          },
+          {
+            "id": "xxX",
+            "label": "...xx.x"
+          },
+          {
+            "id": "choice14",
+            "label": "...xxx."
+          },
+          {
+            "id": "xxxx",
+            "label": "...xxxx"
+          },
+          {
+            "id": "choice16",
+            "label": "..x...."
+          },
+          {
+            "id": "choice17",
+            "label": "..x...x"
+          },
+          {
+            "id": "choice18",
+            "label": "..x..x."
+          },
+          {
+            "id": "choice19",
+            "label": "..x..xx"
+          },
+          {
+            "id": "choice20",
+            "label": "..x.x.."
+          },
+          {
+            "id": "xXX",
+            "label": "..x.x.x"
+          },
+          {
+            "id": "choice22",
+            "label": "..x.xx."
+          },
+          {
+            "id": "xXxx",
+            "label": "..x.xxx"
+          },
+          {
+            "id": "choice24",
+            "label": "..xx..."
+          },
+          {
+            "id": "choice25",
+            "label": "..xx..x"
+          },
+          {
+            "id": "choice26",
+            "label": "..xx.x."
+          },
+          {
+            "id": "xxXx",
+            "label": "..xx.xx"
+          },
+          {
+            "id": "choice28",
+            "label": "..xxx.."
+          },
+          {
+            "id": "xxxX",
+            "label": "..xxx.x"
+          },
+          {
+            "id": "choice30",
+            "label": "..xxxx."
+          },
+          {
+            "id": "xxxxx",
+            "label": "..xxxxx"
+          },
+          {
+            "id": "choice32",
+            "label": ".x....."
+          },
+          {
+            "id": "choice33",
+            "label": ".x....x"
+          },
+          {
+            "id": "choice34",
+            "label": ".x...x."
+          },
+          {
+            "id": "choice35",
+            "label": ".x...xx"
+          },
+          {
+            "id": "choice36",
+            "label": ".x..x.."
+          },
+          {
+            "id": "choice37",
+            "label": ".x..x.x"
+          },
+          {
+            "id": "choice38",
+            "label": ".x..xx."
+          },
+          {
+            "id": "choice39",
+            "label": ".x..xxx"
+          },
+          {
+            "id": "choice40",
+            "label": ".x.x..."
+          },
+          {
+            "id": "choice41",
+            "label": ".x.x..x"
+          },
+          {
+            "id": "choice42",
+            "label": ".x.x.x."
+          },
+          {
+            "id": "xXXx",
+            "label": ".x.x.xx"
+          },
+          {
+            "id": "choice44",
+            "label": ".x.xx.."
+          },
+          {
+            "id": "xXxX",
+            "label": ".x.xx.x"
+          },
+          {
+            "id": "choice46",
+            "label": ".x.xxx."
+          },
+          {
+            "id": "xXxxx",
+            "label": ".x.xxxx"
+          },
+          {
+            "id": "choice48",
+            "label": ".xx...."
+          },
+          {
+            "id": "choice49",
+            "label": ".xx...x"
+          },
+          {
+            "id": "choice50",
+            "label": ".xx..x."
+          },
+          {
+            "id": "choice51",
+            "label": ".xx..xx"
+          },
+          {
+            "id": "choice52",
+            "label": ".xx.x.."
+          },
+          {
+            "id": "xxXX",
+            "label": ".xx.x.x"
+          },
+          {
+            "id": "choice54",
+            "label": ".xx.xx."
+          },
+          {
+            "id": "xxXxx",
+            "label": ".xx.xxx"
+          },
+          {
+            "id": "choice56",
+            "label": ".xxx..."
+          },
+          {
+            "id": "choice57",
+            "label": ".xxx..x"
+          },
+          {
+            "id": "choice58",
+            "label": ".xxx.x."
+          },
+          {
+            "id": "xxxXx",
+            "label": ".xxx.xx"
+          },
+          {
+            "id": "choice60",
+            "label": ".xxxx.."
+          },
+          {
+            "id": "xxxxX",
+            "label": ".xxxx.x"
+          },
+          {
+            "id": "choice62",
+            "label": ".xxxxx."
+          },
+          {
+            "id": "xxxxxx",
+            "label": ".xxxxxx"
+          },
+          {
+            "id": "choice64",
+            "label": "x......"
+          },
+          {
+            "id": "choice65",
+            "label": "x.....x"
+          },
+          {
+            "id": "choice66",
+            "label": "x....x."
+          },
+          {
+            "id": "choice67",
+            "label": "x....xx"
+          },
+          {
+            "id": "choice68",
+            "label": "x...x.."
+          },
+          {
+            "id": "choice69",
+            "label": "x...x.x"
+          },
+          {
+            "id": "choice70",
+            "label": "x...xx."
+          },
+          {
+            "id": "choice71",
+            "label": "x...xxx"
+          },
+          {
+            "id": "choice72",
+            "label": "x..x..."
+          },
+          {
+            "id": "choice73",
+            "label": "x..x..x"
+          },
+          {
+            "id": "choice74",
+            "label": "x..x.x."
+          },
+          {
+            "id": "choice75",
+            "label": "x..x.xx"
+          },
+          {
+            "id": "choice76",
+            "label": "x..xx.."
+          },
+          {
+            "id": "choice77",
+            "label": "x..xx.x"
+          },
+          {
+            "id": "choice78",
+            "label": "x..xxx."
+          },
+          {
+            "id": "choice79",
+            "label": "x..xxxx"
+          },
+          {
+            "id": "choice80",
+            "label": "x.x...."
+          },
+          {
+            "id": "choice81",
+            "label": "x.x...x"
+          },
+          {
+            "id": "choice82",
+            "label": "x.x..x."
+          },
+          {
+            "id": "choice83",
+            "label": "x.x..xx"
+          },
+          {
+            "id": "choice84",
+            "label": "x.x.x.."
+          },
+          {
+            "id": "xXXX",
+            "label": "x.x.x.x"
+          },
+          {
+            "id": "choice86",
+            "label": "x.x.xx."
+          },
+          {
+            "id": "xXXxx",
+            "label": "x.x.xxx"
+          },
+          {
+            "id": "choice88",
+            "label": "x.xx..."
+          },
+          {
+            "id": "choice89",
+            "label": "x.xx..x"
+          },
+          {
+            "id": "choice90",
+            "label": "x.xx.x."
+          },
+          {
+            "id": "xXxXx",
+            "label": "x.xx.xx"
+          },
+          {
+            "id": "choice92",
+            "label": "x.xxx.."
+          },
+          {
+            "id": "xXxxX",
+            "label": "x.xxx.x"
+          },
+          {
+            "id": "choice94",
+            "label": "x.xxxx."
+          },
+          {
+            "id": "xXxxxx",
+            "label": "x.xxxxx"
+          },
+          {
+            "id": "choice96",
+            "label": "xx....."
+          },
+          {
+            "id": "choice97",
+            "label": "xx....x"
+          },
+          {
+            "id": "choice98",
+            "label": "xx...x."
+          },
+          {
+            "id": "choice99",
+            "label": "xx...xx"
+          },
+          {
+            "id": "choice100",
+            "label": "xx..x.."
+          },
+          {
+            "id": "choice101",
+            "label": "xx..x.x"
+          },
+          {
+            "id": "choice102",
+            "label": "xx..xx."
+          },
+          {
+            "id": "choice103",
+            "label": "xx..xxx"
+          },
+          {
+            "id": "choice104",
+            "label": "xx.x..."
+          },
+          {
+            "id": "choice105",
+            "label": "xx.x..x"
+          },
+          {
+            "id": "choice106",
+            "label": "xx.x.x."
+          },
+          {
+            "id": "xxXXx",
+            "label": "xx.x.xx"
+          },
+          {
+            "id": "choice108",
+            "label": "xx.xx.."
+          },
+          {
+            "id": "xxXxX",
+            "label": "xx.xx.x"
+          },
+          {
+            "id": "choice110",
+            "label": "xx.xxx."
+          },
+          {
+            "id": "xxXxxx",
+            "label": "xx.xxxx"
+          },
+          {
+            "id": "choice112",
+            "label": "xxx...."
+          },
+          {
+            "id": "choice113",
+            "label": "xxx...x"
+          },
+          {
+            "id": "choice114",
+            "label": "xxx..x."
+          },
+          {
+            "id": "choice115",
+            "label": "xxx..xx"
+          },
+          {
+            "id": "choice116",
+            "label": "xxx.x.."
+          },
+          {
+            "id": "xxxXX",
+            "label": "xxx.x.x"
+          },
+          {
+            "id": "choice118",
+            "label": "xxx.xx."
+          },
+          {
+            "id": "xxxXxx",
+            "label": "xxx.xxx"
+          },
+          {
+            "id": "choice120",
+            "label": "xxxx..."
+          },
+          {
+            "id": "choice121",
+            "label": "xxxx..x"
+          },
+          {
+            "id": "choice122",
+            "label": "xxxx.x."
+          },
+          {
+            "id": "xxxxXx",
+            "label": "xxxx.xx"
+          },
+          {
+            "id": "choice124",
+            "label": "xxxxx.."
+          },
+          {
+            "id": "xxxxxX",
+            "label": "xxxxx.x"
+          },
+          {
+            "id": "choice126",
+            "label": "xxxxxx."
+          },
+          {
+            "id": "xxxxxxx",
+            "label": "xxxxxxx"
+          }
         ]
       },
-      "display": "enum"
+      "slot": 2,
+      "unit": "none",
+      "caption": "enumLabel"
     },
     {
       "id": "step8",
@@ -654,13 +2236,27 @@
       "mapping": {
         "kind": "enum",
         "labels": [
-          "Rest",
-          "Left",
-          "Right",
-          "Both"
+          {
+            "id": "rest",
+            "label": "Rest"
+          },
+          {
+            "id": "left",
+            "label": "Left"
+          },
+          {
+            "id": "right",
+            "label": "Right"
+          },
+          {
+            "id": "both",
+            "label": "Both"
+          }
         ]
       },
-      "display": "enum"
+      "slot": 3,
+      "unit": "none",
+      "caption": "enumLabel"
     }
   ],
   "resources": {
@@ -677,5 +2273,601 @@
     "bufferBytes": 32768,
     "busShift": 7
   },
-  "presets": {}
+  "presets": {},
+  "savedOrder": {
+    "parameters": [
+      [
+        "macro1",
+        false,
+        []
+      ],
+      [
+        "macro2",
+        false,
+        []
+      ],
+      [
+        "macro3",
+        false,
+        []
+      ],
+      [
+        "macro4",
+        false,
+        []
+      ],
+      [
+        "warmth",
+        false,
+        []
+      ],
+      [
+        "mix",
+        false,
+        []
+      ],
+      [
+        "lefttail",
+        false,
+        [
+          "choice0",
+          "x",
+          "choice2",
+          "xx",
+          "choice4",
+          "xX",
+          "choice6",
+          "xxx",
+          "choice8",
+          "choice9",
+          "choice10",
+          "xXx",
+          "choice12",
+          "xxX",
+          "choice14",
+          "xxxx",
+          "choice16",
+          "choice17",
+          "choice18",
+          "choice19",
+          "choice20",
+          "xXX",
+          "choice22",
+          "xXxx",
+          "choice24",
+          "choice25",
+          "choice26",
+          "xxXx",
+          "choice28",
+          "xxxX",
+          "choice30",
+          "xxxxx",
+          "choice32",
+          "choice33",
+          "choice34",
+          "choice35",
+          "choice36",
+          "choice37",
+          "choice38",
+          "choice39",
+          "choice40",
+          "choice41",
+          "choice42",
+          "xXXx",
+          "choice44",
+          "xXxX",
+          "choice46",
+          "xXxxx",
+          "choice48",
+          "choice49",
+          "choice50",
+          "choice51",
+          "choice52",
+          "xxXX",
+          "choice54",
+          "xxXxx",
+          "choice56",
+          "choice57",
+          "choice58",
+          "xxxXx",
+          "choice60",
+          "xxxxX",
+          "choice62",
+          "xxxxxx",
+          "choice64",
+          "choice65",
+          "choice66",
+          "choice67",
+          "choice68",
+          "choice69",
+          "choice70",
+          "choice71",
+          "choice72",
+          "choice73",
+          "choice74",
+          "choice75",
+          "choice76",
+          "choice77",
+          "choice78",
+          "choice79",
+          "choice80",
+          "choice81",
+          "choice82",
+          "choice83",
+          "choice84",
+          "xXXX",
+          "choice86",
+          "xXXxx",
+          "choice88",
+          "choice89",
+          "choice90",
+          "xXxXx",
+          "choice92",
+          "xXxxX",
+          "choice94",
+          "xXxxxx",
+          "choice96",
+          "choice97",
+          "choice98",
+          "choice99",
+          "choice100",
+          "choice101",
+          "choice102",
+          "choice103",
+          "choice104",
+          "choice105",
+          "choice106",
+          "xxXXx",
+          "choice108",
+          "xxXxX",
+          "choice110",
+          "xxXxxx",
+          "choice112",
+          "choice113",
+          "choice114",
+          "choice115",
+          "choice116",
+          "xxxXX",
+          "choice118",
+          "xxxXxx",
+          "choice120",
+          "choice121",
+          "choice122",
+          "xxxxXx",
+          "choice124",
+          "xxxxxX",
+          "choice126",
+          "xxxxxxx"
+        ]
+      ],
+      [
+        "righttail",
+        false,
+        [
+          "choice0",
+          "x",
+          "choice2",
+          "xx",
+          "choice4",
+          "xX",
+          "choice6",
+          "xxx",
+          "choice8",
+          "choice9",
+          "choice10",
+          "xXx",
+          "choice12",
+          "xxX",
+          "choice14",
+          "xxxx",
+          "choice16",
+          "choice17",
+          "choice18",
+          "choice19",
+          "choice20",
+          "xXX",
+          "choice22",
+          "xXxx",
+          "choice24",
+          "choice25",
+          "choice26",
+          "xxXx",
+          "choice28",
+          "xxxX",
+          "choice30",
+          "xxxxx",
+          "choice32",
+          "choice33",
+          "choice34",
+          "choice35",
+          "choice36",
+          "choice37",
+          "choice38",
+          "choice39",
+          "choice40",
+          "choice41",
+          "choice42",
+          "xXXx",
+          "choice44",
+          "xXxX",
+          "choice46",
+          "xXxxx",
+          "choice48",
+          "choice49",
+          "choice50",
+          "choice51",
+          "choice52",
+          "xxXX",
+          "choice54",
+          "xxXxx",
+          "choice56",
+          "choice57",
+          "choice58",
+          "xxxXx",
+          "choice60",
+          "xxxxX",
+          "choice62",
+          "xxxxxx",
+          "choice64",
+          "choice65",
+          "choice66",
+          "choice67",
+          "choice68",
+          "choice69",
+          "choice70",
+          "choice71",
+          "choice72",
+          "choice73",
+          "choice74",
+          "choice75",
+          "choice76",
+          "choice77",
+          "choice78",
+          "choice79",
+          "choice80",
+          "choice81",
+          "choice82",
+          "choice83",
+          "choice84",
+          "xXXX",
+          "choice86",
+          "xXXxx",
+          "choice88",
+          "choice89",
+          "choice90",
+          "xXxXx",
+          "choice92",
+          "xXxxX",
+          "choice94",
+          "xXxxxx",
+          "choice96",
+          "choice97",
+          "choice98",
+          "choice99",
+          "choice100",
+          "choice101",
+          "choice102",
+          "choice103",
+          "choice104",
+          "choice105",
+          "choice106",
+          "xxXXx",
+          "choice108",
+          "xxXxX",
+          "choice110",
+          "xxXxxx",
+          "choice112",
+          "choice113",
+          "choice114",
+          "choice115",
+          "choice116",
+          "xxxXX",
+          "choice118",
+          "xxxXxx",
+          "choice120",
+          "choice121",
+          "choice122",
+          "xxxxXx",
+          "choice124",
+          "xxxxxX",
+          "choice126",
+          "xxxxxxx"
+        ]
+      ]
+    ],
+    "shift": [
+      [
+        "mode",
+        false,
+        [
+          "collision",
+          "transientSpace",
+          "formant",
+          "stereoGate",
+          "dynamicDirt",
+          "memoryDrive",
+          "tunedDirt",
+          "spall"
+        ]
+      ],
+      [
+        "lefthead",
+        false,
+        [
+          "choice0",
+          "x",
+          "choice2",
+          "xx",
+          "choice4",
+          "xX",
+          "choice6",
+          "xxx",
+          "choice8",
+          "choice9",
+          "choice10",
+          "xXx",
+          "choice12",
+          "xxX",
+          "choice14",
+          "xxxx",
+          "choice16",
+          "choice17",
+          "choice18",
+          "choice19",
+          "choice20",
+          "xXX",
+          "choice22",
+          "xXxx",
+          "choice24",
+          "choice25",
+          "choice26",
+          "xxXx",
+          "choice28",
+          "xxxX",
+          "choice30",
+          "xxxxx",
+          "choice32",
+          "choice33",
+          "choice34",
+          "choice35",
+          "choice36",
+          "choice37",
+          "choice38",
+          "choice39",
+          "choice40",
+          "choice41",
+          "choice42",
+          "xXXx",
+          "choice44",
+          "xXxX",
+          "choice46",
+          "xXxxx",
+          "choice48",
+          "choice49",
+          "choice50",
+          "choice51",
+          "choice52",
+          "xxXX",
+          "choice54",
+          "xxXxx",
+          "choice56",
+          "choice57",
+          "choice58",
+          "xxxXx",
+          "choice60",
+          "xxxxX",
+          "choice62",
+          "xxxxxx",
+          "choice64",
+          "choice65",
+          "choice66",
+          "choice67",
+          "choice68",
+          "choice69",
+          "choice70",
+          "choice71",
+          "choice72",
+          "choice73",
+          "choice74",
+          "choice75",
+          "choice76",
+          "choice77",
+          "choice78",
+          "choice79",
+          "choice80",
+          "choice81",
+          "choice82",
+          "choice83",
+          "choice84",
+          "xXXX",
+          "choice86",
+          "xXXxx",
+          "choice88",
+          "choice89",
+          "choice90",
+          "xXxXx",
+          "choice92",
+          "xXxxX",
+          "choice94",
+          "xXxxxx",
+          "choice96",
+          "choice97",
+          "choice98",
+          "choice99",
+          "choice100",
+          "choice101",
+          "choice102",
+          "choice103",
+          "choice104",
+          "choice105",
+          "choice106",
+          "xxXXx",
+          "choice108",
+          "xxXxX",
+          "choice110",
+          "xxXxxx",
+          "choice112",
+          "choice113",
+          "choice114",
+          "choice115",
+          "choice116",
+          "xxxXX",
+          "choice118",
+          "xxxXxx",
+          "choice120",
+          "choice121",
+          "choice122",
+          "xxxxXx",
+          "choice124",
+          "xxxxxX",
+          "choice126",
+          "xxxxxxx"
+        ]
+      ],
+      [
+        "righthead",
+        false,
+        [
+          "choice0",
+          "x",
+          "choice2",
+          "xx",
+          "choice4",
+          "xX",
+          "choice6",
+          "xxx",
+          "choice8",
+          "choice9",
+          "choice10",
+          "xXx",
+          "choice12",
+          "xxX",
+          "choice14",
+          "xxxx",
+          "choice16",
+          "choice17",
+          "choice18",
+          "choice19",
+          "choice20",
+          "xXX",
+          "choice22",
+          "xXxx",
+          "choice24",
+          "choice25",
+          "choice26",
+          "xxXx",
+          "choice28",
+          "xxxX",
+          "choice30",
+          "xxxxx",
+          "choice32",
+          "choice33",
+          "choice34",
+          "choice35",
+          "choice36",
+          "choice37",
+          "choice38",
+          "choice39",
+          "choice40",
+          "choice41",
+          "choice42",
+          "xXXx",
+          "choice44",
+          "xXxX",
+          "choice46",
+          "xXxxx",
+          "choice48",
+          "choice49",
+          "choice50",
+          "choice51",
+          "choice52",
+          "xxXX",
+          "choice54",
+          "xxXxx",
+          "choice56",
+          "choice57",
+          "choice58",
+          "xxxXx",
+          "choice60",
+          "xxxxX",
+          "choice62",
+          "xxxxxx",
+          "choice64",
+          "choice65",
+          "choice66",
+          "choice67",
+          "choice68",
+          "choice69",
+          "choice70",
+          "choice71",
+          "choice72",
+          "choice73",
+          "choice74",
+          "choice75",
+          "choice76",
+          "choice77",
+          "choice78",
+          "choice79",
+          "choice80",
+          "choice81",
+          "choice82",
+          "choice83",
+          "choice84",
+          "xXXX",
+          "choice86",
+          "xXXxx",
+          "choice88",
+          "choice89",
+          "choice90",
+          "xXxXx",
+          "choice92",
+          "xXxxX",
+          "choice94",
+          "xXxxxx",
+          "choice96",
+          "choice97",
+          "choice98",
+          "choice99",
+          "choice100",
+          "choice101",
+          "choice102",
+          "choice103",
+          "choice104",
+          "choice105",
+          "choice106",
+          "xxXXx",
+          "choice108",
+          "xxXxX",
+          "choice110",
+          "xxXxxx",
+          "choice112",
+          "choice113",
+          "choice114",
+          "choice115",
+          "choice116",
+          "xxxXX",
+          "choice118",
+          "xxxXxx",
+          "choice120",
+          "choice121",
+          "choice122",
+          "xxxxXx",
+          "choice124",
+          "xxxxxX",
+          "choice126",
+          "xxxxxxx"
+        ]
+      ],
+      [
+        "step8",
+        false,
+        [
+          "rest",
+          "left",
+          "right",
+          "both"
+        ]
+      ]
+    ]
+  }
 }

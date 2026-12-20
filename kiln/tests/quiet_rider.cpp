@@ -13,7 +13,7 @@ static bool reacts(unsigned peak,int elapsed) {
     bool grabbed=false;
     for(unsigned i=0;i<150;++i){
         s.accept_return_meter(i==2?peak|1u:0);
-        kiln::display(s,in,f);
+        kiln::display(s, opxy::EffectScreenInput{in, false, {}, {}, {}}, f);
         if(!opxy::draw::valid(f))return false;
         grabbed|=f.nodes[kiln::relief::poseNodes[2]].x!=opxy::draw::hidden_x*opxy::draw::unit;
     }
