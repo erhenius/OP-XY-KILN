@@ -1,5 +1,7 @@
 # Building KILN 0.2.5
 
+> For current development, use the [SDK 2 checks on main](../README.md). The packaging and device instructions below refer to earlier releases. For the 1.46 build, start from the [matching source](https://github.com/erhenius/OP-XY-KILN/tree/ba2bb3e675e39100e379a7d03b68a511ff6f17d2).
+
 ## Using TE Builder
 
 1. Download the repository ZIP or the standalone source release.

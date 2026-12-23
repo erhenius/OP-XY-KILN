@@ -1,10 +1,10 @@
 # KILN
 
-> **SDK 2 development branch** · [Open-XY 072fcc5a](https://github.com/etcetc000/open-xy/commit/072fcc5a66427ec661f6945ed849b21c16851b2c) · [Original source](https://github.com/erhenius/OP-XY-KILN/tree/ba2bb3e675e39100e379a7d03b68a511ff6f17d2)
+> **SDK 2 on main** · [Open-XY SDK 2 · 387f6132](https://github.com/etcetc000/open-xy/commit/387f61321ff725949a370529003f1bffd57339d8) · [SDK 1.46 source](https://github.com/erhenius/OP-XY-KILN/tree/ba2bb3e675e39100e379a7d03b68a511ff6f17d2)
 >
 > This port covers the stereo processor, gate patterns and display. The return meter still needs a device service. The rider tests inject meter values, so verify its response to a live send before release. A Linux host comparison with the SDK 1.46 reference matched 4,096 audio blocks and 2,048 display frames byte for byte.
 >
-> Hardware validation is pending. Use the original source for an installation. The existing release files and build instructions target earlier SDKs.
+> Five host tests and the preview passed. The saved-control comparison passed. Hardware validation is pending. Use the linked SDK 1.46 revision for older packages and instructions.
 
 ### Check the SDK 2 source
 
@@ -26,9 +26,9 @@ KILN runs once on the stereo sum of each send. Tracks feeding FX I interact with
 
 The standalone KILN return-meter port for SDK 1.43 passed its host checks and expanded-memory Blackfin link on Windows. Device verification of this layout is pending. [SDK 1.43 changes and checks](https://github.com/erhenius/OP-XY-KILN/pull/1)
 
-## SDK 1.46 source
+## Legacy SDK 1.46 source
 
-**[Download the SDK 1.46 source ZIP](https://github.com/erhenius/OP-XY-KILN/raw/refs/heads/main/release/KILN-SDK1.46.zip)** · [Open-XY v0.0.8.5](https://github.com/etcetc000/open-xy/tree/v0.0.8.5) · OP-XY OS 1.2.1
+**[Download the SDK 1.46 source ZIP](https://github.com/erhenius/OP-XY-KILN/raw/ba2bb3e675e39100e379a7d03b68a511ff6f17d2/release/KILN-SDK1.46.zip)** · [Open-XY v0.0.8.5](https://github.com/etcetc000/open-xy/tree/v0.0.8.5) · OP-XY OS 1.2.1
 
 The host checks passed. The Linux Blackfin development build matched a fresh rebuild. Hardware testing is pending. This package contains source code. Supply your own stock OS for the build.
 
@@ -51,7 +51,7 @@ Choose KILN on **FX I** or **FX II**, then raise the matching send on an instrum
 
 [Illustrated manual and control reference](docs/MANUAL.md)
 
-## Build it
+## Build the earlier release
 
 **With TE Builder**, import the repository ZIP through **Add machine / Import source**, select KILN 0.2.5 and build your collection with the **4 MiB** profile. The machine bundle declares its meter integration.
 
